@@ -4,7 +4,7 @@ You need to update these files:
 
 ```python
 DEFAULT_CONFIG = {
-[New Prompt] = "[Default Value]",
+    [New Prompt] = "[Default Value]",
 }
 ```
 
