@@ -1,4 +1,4 @@
-You need to update these files:
+Assume you are adding `[New Prompt]`, you need to update these files:
 
 ## models/config.py
 
