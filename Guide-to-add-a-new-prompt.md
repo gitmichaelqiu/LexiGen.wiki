@@ -31,19 +31,6 @@ class SettingsService:
         self.[New Prompt] = self.external_[New Prompt]
 ```
 
-## ui/components/sentence_widget.py
-
-```python
-class AnalysisWindow():
-    def __init__():
-        if r'{Placeholder}' not in api_service.settings_service.get_settings("[New Prompt]"):
-            messagebox.showerror(
-                get_translation(language, "error_title"),
-                get_translation(language, "invalid_prompt_format")
-            )
-            return
-```
-
 ## ui/components/settings_panel.py
 
 ```python
