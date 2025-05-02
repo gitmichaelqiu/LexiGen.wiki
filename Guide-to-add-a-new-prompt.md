@@ -10,8 +10,6 @@ DEFAULT_CONFIG = {
 
 ## services/settings_service.py
 
-Update
-
 ```python
 class SettingsService:
     def __init__():
